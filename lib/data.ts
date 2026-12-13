@@ -137,7 +137,7 @@ const sl: SiteContent = {
   },
 
   hero: {
-    available: "Na voljo za zaposlitev",
+    available: "Odprt za projekte",
     viewProjects: "Poglej projekte",
     contactMe: "Kontaktiraj me",
     downloadCv: "Prenesi CV",
@@ -289,10 +289,12 @@ const sl: SiteContent = {
     "PostgreSQL",
     "Prisma",
     "Payload CMS",
-    "Shopify",
+    "Shopify (Liquid, Admin GraphQL)",
     "Docker",
+    "Cloudflare (Workers, D1, R2, Tunnel)",
     "Stripe",
     "Git / GitHub",
+    "GitHub Actions",
     "Vitest",
     "Playwright",
     "SaaS aplikacije",
@@ -303,12 +305,18 @@ const sl: SiteContent = {
 
   experience: [
     {
+      role: "Junior razvijalec in upravljavec spletne trgovine",
+      org: "4Endurance (Ljubljana)",
+      period: "okt. 2026 – danes",
+      bullets: ["Razvoj in vzdrževanje Shopify trgovin ter internih aplikacij."],
+    },
+    {
       role: "Junior Software Engineer",
       org: "Uroš Mencinger s.p.",
-      period: "okt. 2025 – danes",
+      period: "okt. 2025 – sep. 2026",
       bullets: [
-        "Zgradil in vzdržujem dva SaaS produkta v produkciji (~110.000 vrstic, 667 commitov)",
-        "Produkcijo vodim sam: deployi, migracije baze, backupi, alerti",
+        "Zgradil in vzdrževal dva SaaS produkta v produkciji (~110.000 vrstic, 667 commitov)",
+        "Produkcijo sem vodil sam: deployi, migracije baze, backupi, alerti",
         "AI funkcije v produkciji prek Anthropic API",
         "Delo z naročniki od zahtev do predaje",
       ],
@@ -354,7 +362,7 @@ const sl: SiteContent = {
   },
 
   contact: {
-    text: "Iščeš razvijalca za zaposlitev? Z veseljem se pogovorim o priložnostih, projektih ali sodelovanju. Najhitreje me dobiš po e-pošti.",
+    text: "Imaš projekt ali idejo? Z veseljem se pogovorim o sodelovanju. Najhitreje me dobiš po e-pošti.",
     sendEmail: "Pošlji e-pošto",
     downloadCv: "Prenesi CV",
     linkSoon: "Povezava bo dodana kmalu",
@@ -411,7 +419,7 @@ const en: SiteContent = {
   },
 
   hero: {
-    available: "Available for work",
+    available: "Open to projects",
     viewProjects: "View projects",
     contactMe: "Contact me",
     downloadCv: "Download CV",
@@ -563,10 +571,12 @@ const en: SiteContent = {
     "PostgreSQL",
     "Prisma",
     "Payload CMS",
-    "Shopify",
+    "Shopify (Liquid, Admin GraphQL)",
     "Docker",
+    "Cloudflare (Workers, D1, R2, Tunnel)",
     "Stripe",
     "Git / GitHub",
+    "GitHub Actions",
     "Vitest",
     "Playwright",
     "SaaS applications",
@@ -577,12 +587,18 @@ const en: SiteContent = {
 
   experience: [
     {
+      role: "Junior Developer & Webshop Manager",
+      org: "4Endurance (Ljubljana)",
+      period: "Oct 2026 – present",
+      bullets: ["Developing and maintaining Shopify stores and internal applications."],
+    },
+    {
       role: "Junior Software Engineer",
       org: "Uroš Mencinger s.p.",
-      period: "Oct 2025 – present",
+      period: "Oct 2025 – Sep 2026",
       bullets: [
-        "Built and maintain two SaaS products in production (~110,000 lines, 667 commits)",
-        "I run production myself: deploys, database migrations, backups, alerting",
+        "Built and maintained two SaaS products in production (~110,000 lines, 667 commits)",
+        "Ran production myself: deploys, database migrations, backups, alerting",
         "AI features in production via the Anthropic API",
         "Client work from requirements to delivery",
       ],
@@ -628,7 +644,7 @@ const en: SiteContent = {
   },
 
   contact: {
-    text: "Looking for a developer to join your team? I'm happy to talk about opportunities, projects or collaboration. Email is the fastest way to reach me.",
+    text: "Have a project or an idea? I'm happy to talk about working together. Email is the fastest way to reach me.",
     sendEmail: "Send an email",
     downloadCv: "Download CV",
     linkSoon: "Link coming soon",

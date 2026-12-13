@@ -73,7 +73,7 @@ const sl: CvContent = {
   ui: {
     backToSite: "Nazaj na stran",
     downloadPdf: "Prenesi PDF",
-    available: "Na voljo za zaposlitev",
+    available: "Odprt za projekte",
     copy: "Kopiraj e-naslov",
     copied: "Kopirano",
     opensInNewTab: "odpre se v novem zavihku",
@@ -110,7 +110,7 @@ const sl: CvContent = {
   },
 
   profile:
-    "Inženir informatike iz Lesc. Zadnji dve leti sam gradim in vzdržujem spletne aplikacije v produkciji, od podatkovnega modela do plačil in vzdrževanja. Delam v TypeScriptu (Next.js, React, Prisma) in Pythonu (FastAPI, SQLAlchemy) nad PostgreSQL, AI pa imam v živi uporabi, ne v demu.",
+    "Inženir informatike iz Lesc. Dve leti sem sam gradil in vzdrževal spletne aplikacije v produkciji, od podatkovnega modela do plačil in vzdrževanja, zdaj pa v 4Endurance razvijam Shopify trgovine in interne aplikacije. Delam v TypeScriptu (Next.js, React, Prisma) in Pythonu (FastAPI, SQLAlchemy) nad PostgreSQL, AI pa imam v živi uporabi, ne v demu.",
 
   projects: [
     {
@@ -179,11 +179,17 @@ const sl: CvContent = {
 
   experience: [
     {
+      role: "Junior razvijalec in upravljavec spletne trgovine",
+      org: "4Endurance (Ljubljana)",
+      period: "okt. 2026 – danes",
+      bullets: ["Razvoj in vzdrževanje Shopify trgovin ter internih aplikacij."],
+    },
+    {
       role: "Junior Software Engineer",
       org: "Uroš Mencinger s.p.",
-      period: "okt. 2025 – danes",
+      period: "okt. 2025 – sep. 2026",
       bullets: [
-        "Produkcijo vodim sam: deployi, migracije baze, backupi, alerti",
+        "Produkcijo sem vodil sam: deployi, migracije baze, backupi, alerti",
         "AI funkcije v produkciji prek Anthropic API",
         "Delo z naročniki od zahtev do predaje",
       ],
@@ -215,9 +221,9 @@ const sl: CvContent = {
       { label: "Backend", items: ["FastAPI", "Prisma", "Payload CMS"] },
       { label: "Baze", items: ["PostgreSQL", "Relacijske baze podatkov"] },
       { label: "AI integracije", items: ["Anthropic API", "OCR", "Structured outputs"] },
-      { label: "Infrastruktura", items: ["Docker", "Stripe"] },
+      { label: "Infrastruktura", items: ["Docker", "Cloudflare (Workers, D1, R2, Tunnel)", "GitHub Actions", "Stripe"] },
       { label: "Testiranje", items: ["Vitest", "Playwright"] },
-      { label: "Ostalo", items: ["Git / GitHub", "Shopify", "Liquid", "SaaS aplikacije", "CRM sistemi"] },
+      { label: "Ostalo", items: ["Git / GitHub", "Shopify (Liquid, Admin GraphQL)", "SaaS aplikacije", "CRM sistemi"] },
     ],
     schoolNote: "Šolsko znanje: C# in .NET, brez produkcijske kode.",
   },
@@ -248,7 +254,7 @@ const en: CvContent = {
   ui: {
     backToSite: "Back to site",
     downloadPdf: "Download PDF",
-    available: "Available for work",
+    available: "Open to projects",
     copy: "Copy email",
     copied: "Copied",
     opensInNewTab: "opens in a new tab",
@@ -285,7 +291,7 @@ const en: CvContent = {
   },
 
   profile:
-    "Engineer of Informatics from Lesce, Slovenia. For the past two years I have been building and maintaining production web applications on my own, from data model to payments and maintenance. I work in TypeScript (Next.js, React, Prisma) and Python (FastAPI, SQLAlchemy) on PostgreSQL, and my AI features run in production, not in demos.",
+    "Engineer of Informatics from Lesce, Slovenia. For two years I built and maintained production web applications on my own, from data model to payments and maintenance; I now develop Shopify stores and internal applications at 4Endurance. I work in TypeScript (Next.js, React, Prisma) and Python (FastAPI, SQLAlchemy) on PostgreSQL, and my AI features run in production, not in demos.",
 
   projects: [
     {
@@ -354,11 +360,17 @@ const en: CvContent = {
 
   experience: [
     {
+      role: "Junior Developer & Webshop Manager",
+      org: "4Endurance (Ljubljana)",
+      period: "Oct 2026 – present",
+      bullets: ["Developing and maintaining Shopify stores and internal applications."],
+    },
+    {
       role: "Junior Software Engineer",
       org: "Uroš Mencinger s.p.",
-      period: "Oct 2025 – present",
+      period: "Oct 2025 – Sep 2026",
       bullets: [
-        "I run production myself: deploys, database migrations, backups, alerting",
+        "Ran production myself: deploys, database migrations, backups, alerting",
         "AI features in production via the Anthropic API",
         "Client work from requirements to delivery",
       ],
@@ -390,9 +402,9 @@ const en: CvContent = {
       { label: "Backend", items: ["FastAPI", "Prisma", "Payload CMS"] },
       { label: "Databases", items: ["PostgreSQL", "Relational databases"] },
       { label: "AI integrations", items: ["Anthropic API", "OCR", "Structured outputs"] },
-      { label: "Infrastructure", items: ["Docker", "Stripe"] },
+      { label: "Infrastructure", items: ["Docker", "Cloudflare (Workers, D1, R2, Tunnel)", "GitHub Actions", "Stripe"] },
       { label: "Testing", items: ["Vitest", "Playwright"] },
-      { label: "Other", items: ["Git / GitHub", "Shopify", "Liquid", "SaaS applications", "CRM systems"] },
+      { label: "Other", items: ["Git / GitHub", "Shopify (Liquid, Admin GraphQL)", "SaaS applications", "CRM systems"] },
     ],
     schoolNote: "Coursework only: C# and .NET, no production code.",
   },
