@@ -305,7 +305,7 @@ const sl: SiteContent = {
 
   experience: [
     {
-      role: "Junior razvijalec in upravljavec spletne trgovine",
+      role: "Razvijalec in upravljavec spletne trgovine",
       org: "4Endurance (Ljubljana)",
       period: "okt. 2026 – danes",
       bullets: ["Razvoj in vzdrževanje Shopify trgovin ter internih aplikacij."],
@@ -587,7 +587,7 @@ const en: SiteContent = {
 
   experience: [
     {
-      role: "Junior Developer & Webshop Manager",
+      role: "Developer & Webshop Manager",
       org: "4Endurance (Ljubljana)",
       period: "Oct 2026 – present",
       bullets: ["Developing and maintaining Shopify stores and internal applications."],
